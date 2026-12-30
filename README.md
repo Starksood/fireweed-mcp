@@ -2,6 +2,8 @@
 
 <!-- mcp-name: io.github.Starksood/fireweed-mcp -->
 
+[![Starksood/fireweed-mcp MCP server](https://glama.ai/mcp/servers/Starksood/fireweed-mcp/badges/score.svg)](https://glama.ai/mcp/servers/Starksood/fireweed-mcp)
+
 Agent memory where every fact carries a receipt.
 
 ```
